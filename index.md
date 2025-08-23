@@ -13,3 +13,7 @@ int newNum;
 cin >> newNum;
 cout << num + newNum;
 ```
+
+- [ ] Work on GitHub
+- [ ] Finish GitHub
+- [x] Watch TV
